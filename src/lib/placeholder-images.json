@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "B08N5TR792",
+      "description": "A modern smart drone flying over a mountain landscape.",
+      "imageUrl": "https://picsum.photos/seed/B08N5TR792/600/400",
+      "imageHint": "drone landscape"
+    },
+    {
+      "id": "1954781035",
+      "description": "An open book with glowing pages in a dark library.",
+      "imageUrl": "https://picsum.photos/seed/1954781035/600/400",
+      "imageHint": "magic book"
+    },
+    {
+      "id": "B07FF63F9N",
+      "description": "A sleek, stainless steel espresso machine on a kitchen counter.",
+      "imageUrl": "https://picsum.photos/seed/B07FF63F9N/600/400",
+      "imageHint": "espresso machine"
+    }
+  ]
+}
